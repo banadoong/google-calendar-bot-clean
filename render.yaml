@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: google-calendar-bot
+    env: docker
+    plan: free
+    autoDeploy: true
+    region: singapore
